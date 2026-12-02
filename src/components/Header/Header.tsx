@@ -3,7 +3,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {ArrowDownToLine} from '@/assets/icons/export';
 import {Brand} from '@/components/smallComponents/Brand/Brand';
-import {downloadUrl} from '@/constants/links';
+import {downloadUrl, feedbackUrl} from '@/constants/links';
 import {useScrollReveal} from '@/hooks/useScrollReveal';
 import styles from './Header.module.scss';
 
@@ -58,6 +58,8 @@ export function Header() {
                                                                                               onClick={() => setMenuOpen(false)}>Como
                     funciona</a><a href="#projeto" onClick={() => setMenuOpen(false)}>O projeto</a><a href="#duvidas"
                                                                                                       onClick={() => setMenuOpen(false)}>Dúvidas</a>
+                    <a href={feedbackUrl} target="_blank" rel="noreferrer"
+                       onClick={() => setMenuOpen(false)}>Avalie-nos</a>
                 </nav>
                 <div className={styles.headerActions}>
                     <a className={styles.headerDownload} href={downloadUrl} aria-label="Baixar app para Android"><span>Baixar app</span>

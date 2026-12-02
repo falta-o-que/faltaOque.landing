@@ -1,6 +1,6 @@
 import {Brand} from '@/components/smallComponents/Brand/Brand';
 import {ExternalLink} from '@/components/smallComponents/ExternalLink/ExternalLink';
-import {repositoryUrl} from '@/constants/links';
+import {feedbackUrl, repositoryUrl} from '@/constants/links';
 import styles from './Footer.module.scss';
 
 export function Footer() {
@@ -12,6 +12,7 @@ export function Footer() {
                     <a href="#recursos">O aplicativo</a>
                     <a href="#como-funciona">Como funciona</a>
                     <a href="#duvidas">Dúvidas</a>
+                    <ExternalLink href={feedbackUrl}>Avalie-nos</ExternalLink>
                     <ExternalLink href={repositoryUrl}>GitHub</ExternalLink>
                 </div>
             </div>
